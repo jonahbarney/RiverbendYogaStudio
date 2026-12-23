@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Workshops and registration | Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -41,7 +42,8 @@
       <h2>Request a spot</h2>
       <p>This practice form does not send a registration to the studio.
         Use fictional details when testing. Fields marked required must be completed.</p>
-      <form action="events.html" method="get">
+      <form id="registration-form" action="events.html" method="get">
+        <p id="saved-interest-note" class="form-note" role="status" hidden></p>
         <fieldset>
           <legend>Contact information</legend>
           <p><label for="name">Name (required)</label>
@@ -62,9 +64,9 @@
           <p><label for="interest">Class or event (required)</label>
             <select id="interest" name="interest" required>
               <option value="">Choose an option</option>
-              <option>Gentle yoga</option>
-              <option>Vinyasa flow</option>
-              <option>Restorative yoga</option>
+              <option value="gentle">Gentle yoga</option>
+              <option value="vinyasa">Vinyasa flow</option>
+              <option value="restorative">Restorative yoga</option>
               <option>Yoga basics workshop</option>
               <option>Mindful breathing workshop</option>
               <option>Restorative practice workshop</option>
@@ -81,6 +83,7 @@
               maxlength="1000"></textarea></p>
         </fieldset>
         <button type="submit">Request a spot</button>
+        <p id="form-status" class="form-note" role="status" aria-live="polite" hidden></p>
       </form>
     </section>
     </div>

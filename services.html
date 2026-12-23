@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Classes and services | Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,6 +24,27 @@
   </header>
   <main id="main-content">
     <h1>Classes and services</h1>
+    <section class="class-finder" id="class-finder" hidden>
+      <h2>Find a class that fits you</h2>
+      <p>Choose a class to see its focus and weekly schedule. We will remember your selection on this device.</p>
+      <div class="finder-layout">
+        <div class="finder-controls">
+          <label for="class-choice">Your class preference</label>
+          <select id="class-choice">
+            <option value="">Choose a class</option>
+          </select>
+          <button type="button" id="clear-choice" class="secondary-button">Clear preference</button>
+          <p id="preference-status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="class-result" class="class-result" aria-live="polite">
+          <h3 id="result-title">Choose a class to see details</h3>
+          <p id="result-description">Find the right option for your experience and schedule.</p>
+          <p id="result-schedule" hidden></p>
+          <a id="registration-link" class="button-link" href="events.html" hidden>Continue to registration</a>
+        </div>
+      </div>
+    </section>
+    <noscript><p>The class preference tool requires JavaScript. You can still read the class descriptions below.</p></noscript>
     <div class="content-grid">
     <section>
       <h2>Group classes</h2>
